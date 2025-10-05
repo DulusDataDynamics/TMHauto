@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMH Auto Services | Quality Meets Horsepower</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%231a202c"/><path d="M0 0L100 100M100 0L0 100" stroke="%23374151" stroke-width="1"/></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Header -->
+    <header class="bg-gray-800 shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold text-red-500">T M H</h1>
+                <span class="ml-2 text-sm font-light">AUTO SERVICES</span>
+            </div>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-6">
+                    <li><a href="#home" class="hover:text-red-500 transition">Home</a></li>
+                    <li><a href="#services" class="hover:text-red-500 transition">Services</a></li>
+                    <li><a href="#contact" class="hover:text-red-500 transition">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="md:hidden text-xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg py-20 md:py-32">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">WHERE QUALITY MEETS <span class="text-red-500">HORSEPOWER</span></h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Professional auto services including brake repair, alignment, tire fitting and more at 22 Kelly Road.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-red-500 hover:bg-red-600 text-white px-6 py-3 rounded-lg font-semibold transition">Contact Us</a>
+                <a href="#services" class="bg-transparent border border-white hover:bg-white hover:text-gray-900 px-6 py-3 rounded-lg font-semibold transition">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Cards -->
+                <div class="service-card bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <div class="text-red-500 text-4xl mb-4">
+                        <i class="fas fa-car-crash"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">BRAKE</h3>
+                    <p class="text-gray-300">Professional brake inspection, repair and replacement services to keep you safe on the road.</p>
+                </div>
+                
+                <div class="service-card bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <div class="text-red-500 text-4xl mb-4">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">ALIGNMENT</h3>
+                    <p class="text-gray-300">Precision wheel alignment services to improve handling and extend tire life.</p>
+                </div>
+                
+                <div class="service-card bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <div class="text-red-500 text-4xl mb-4">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">SHIMMING</h3>
+                    <p class="text-gray-300">Expert shimming services for proper component alignment and optimal performance.</p>
+                </div>
+                
+                <div class="service-card bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <div class="text-red-500 text-4xl mb-4">
+                        <i class="fas fa-wheel"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">TIRE</h3>
+                    <p class="text-gray-300">Comprehensive tire services including sales, inspection, and maintenance.</p>
+                </div>
+                
+                <div class="service-card bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <div class="text-red-500 text-4xl mb-4">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">TIRE FITTING</h3>
+                    <p class="text-gray-300">Professional tire fitting services with precision and care for your vehicle.</p>
+                </div>
+                
+                <div class="service-card bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <div class="text-red-500 text-4xl mb-4">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">BALANCING</h3>
+                    <p class="text-gray-300">Wheel balancing services to eliminate vibrations and ensure a smooth ride.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-gray-900 p-8 rounded-lg text-center">
+                <h3 class="text-2xl font-bold mb-4">AND SPARE SHOP</h3>
+                <p class="text-gray-300 max-w-2xl mx-auto">We offer a wide selection of quality spare parts and accessories for all your automotive needs. Visit our shop at 22 Kelly Road.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Contact Us</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Get In Touch</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="text-red-500 text-xl mr-4 mt-1">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Address</h4>
+                                <p>22 Kelly Road</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-red-500 text-xl mr-4 mt-1">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Phone</h4>
+                                <a href="tel:+27812950194" class="hover:text-red-500 transition">+27 81 295 0194</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-red-500 text-xl mr-4 mt-1">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Email</h4>
+                                <a href="mailto:tmh@gmail.com" class="hover:text-red-500 transition">tmh@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="font-bold mb-4">Connect With Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="https://wa.me/27812950194" class="bg-green-500 hover:bg-green-600 w-12 h-12 rounded-full flex items-center justify-center transition">
+                                <i class="fab fa-whatsapp text-white text-xl"></i>
+                            </a>
+                            <a href="tel:+27812950194" class="bg-blue-500 hover:bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center transition">
+                                <i class="fas fa-phone text-white text-xl"></i>
+                            </a>
+                            <a href="mailto:tmh@gmail.com" class="bg-red-500 hover:bg-red-600 w-12 h-12 rounded-full flex items-center justify-center transition">
+                                <i class="fas fa-envelope text-white text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex justify-center items-center mb-4">
+                <h2 class="text-2xl font-bold text-red-500">T M H</h2>
+                <span class="ml-2 text-sm font-light">AUTO SERVICES</span>
+            </div>
+            <p class="text-gray-400">WHERE QUALITY MEETS HORSEPOWER</p>
+            <p class="text-gray-400 mt-2">22 Kelly Road</p>
+            <div class="mt-4 flex justify-center space-x-4">
+                <a href="https://wa.me/27812950194" class="text-gray-400 hover:text-green-500 transition">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="tel:+27812950194" class="text-gray-400 hover:text-blue-500 transition">
+                    <i class="fas fa-phone"></i>
+                </a>
+                <a href="mailto:tmh@gmail.com" class="text-gray-400 hover:text-red-500 transition">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <p class="text-gray-500 text-sm mt-6">© 2015 TMH Auto Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Form submission (basic)
+        const contactForm = document.querySelector('form');
+        if(contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! We will get back to you soon.');
+                this.reset();
+            });
+        }
+    </script>
+</body>
+</html>
